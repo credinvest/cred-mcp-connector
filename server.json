@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.credplatform/cred-data",
+  "title": "CRED Data",
+  "description": "Sourced, measured, dated company and market data that AI models and the usual vendors miss.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.credplatform.com/connectors/mcp?utm_source=mcp-registry&utm_medium=app-marketplace&utm_campaign=cred-connector",
+  "icons": [
+    {
+      "src": "https://commercial.credplatform.com/assets/logo/cred-icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.credplatform.com/servers/dead6584b96445209b1f1b444a8b642b/mcp"
+    }
+  ]
+}
