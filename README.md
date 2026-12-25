@@ -70,3 +70,7 @@ Then sign in to CRED in the browser window your client opens. New users can crea
 ## Links
 
 [Setup guide](https://www.credplatform.com/connectors/mcp) · [Pricing](https://www.credplatform.com/pricing) · [Privacy policy](https://www.credplatform.com/privacy-policy) · [Terms](https://www.credplatform.com/terms-of-service) · Support: api-support@credplatform.com
+
+## Licence
+
+The files in this repository, except the CRED logo in `assets/`, are under the [MIT licence](LICENSE). The licence does not cover the CRED name and logo, or the CRED service and its data, which are under the [Terms](https://www.credplatform.com/terms-of-service).
